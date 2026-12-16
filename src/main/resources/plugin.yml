@@ -1,0 +1,14 @@
+name: ValhallasBane
+version: '1.0.0'
+main: dev.valhalla.bane.ValhallaPlugin
+api-version: '26.3'
+description: Chefes míticos nórdicos com presságios, combos e relíquias
+softdepend: [HeadDatabase, ItemsAdder, Oraxen]
+commands:
+  bane:
+    description: Administração do Valhalla's Bane
+    usage: /bane
+    permission: valhalla.admin
+permissions:
+  valhalla.admin:
+    default: op

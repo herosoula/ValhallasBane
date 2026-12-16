@@ -1,0 +1,69 @@
+# peso = frequência relativa no spawn natural
+# vida máxima: 1024 (limite imposto pelo plugin; confira também o spigot.yml)
+tiers:
+  '1':
+    titulo: "O Chamado do Ferro"
+    cor: "<gray>"
+    peso: 65
+    escala: {min: 1.20, max: 1.30}
+    vida: 200
+    dano: 9
+    velocidade: 1.05
+    resistencia-empurrao: 0.4
+    afixos: 2
+    combos: 0
+    combos-disponiveis: []
+    fases: false
+    furia: false
+    equipamento: {peito: IRON_CHESTPLATE, calcas: IRON_LEGGINGS, botas: IRON_BOOTS, arma: IRON_SWORD}
+    xp: {niveis-min: 15, niveis-max: 25, orbes: 500}
+    loot: {rolagens: 1, fragmentos-min: 1, fragmentos-max: 3}
+    barra: {cor: WHITE, simbolo: "⚔", glifo: "<white>\uE001</white>"}
+    frases:
+      - "O aço forjado nas chamas comuns ainda sangra... mas apenas o ferro temperado poderá encarar a sombra que acaba de despertar."
+      - "Nem todo monstro exige a fúria dos deuses; basta uma lâmina de ferro firme e coragem para deter este presságio."
+      - "A ferrugem do medo consome os despreparados — vista seu ferro e prove que sua vontade é mais dura que o minério."
+  '2':
+    titulo: "A Prova do Diamante"
+    cor: "<aqua>"
+    peso: 27
+    escala: {min: 1.35, max: 1.55}
+    vida: 450
+    dano: 15
+    velocidade: 1.10
+    resistencia-empurrao: 0.65
+    afixos: 3
+    combos: 1
+    combos-disponiveis: [investida_do_lobo, prisao_de_helheim, julgamento_do_trovao]
+    fases: false
+    furia: false
+    equipamento: {peito: DIAMOND_CHESTPLATE, calcas: DIAMOND_LEGGINGS, botas: DIAMOND_BOOTS, arma: DIAMOND_SWORD}
+    xp: {niveis-min: 35, niveis-max: 50, orbes: 1500}
+    loot: {rolagens: 1, fragmentos-min: 3, fragmentos-max: 6}
+    barra: {cor: BLUE, simbolo: "❖", glifo: "<white>\uE002</white>"}
+    frases:
+      - "O ferro se partirá como graveto diante desta calamidade; somente o brilho eterno do diamante resistirá ao seu sopro."
+      - "Nas profundezas onde a pressão cria cristais inquebráveis, forja-se a única esperança contra o horror que caminha entre nós."
+      - "Quando a escuridão exige um preço alto, apenas aqueles vestidos com a pureza do diamante ousam cobrar a dívida."
+  '3':
+    titulo: "O Juízo da Netherita"
+    cor: "<dark_red>"
+    peso: 8
+    escala: {min: 1.60, max: 1.85}
+    vida: 1000
+    dano: 22
+    velocidade: 1.15
+    resistencia-empurrao: 0.9
+    afixos: 4
+    combos: 2
+    combos-disponiveis: [investida_do_lobo, prisao_de_helheim, julgamento_do_trovao]
+    fases: true
+    furia: true
+    equipamento: {peito: NETHERITE_CHESTPLATE, calcas: NETHERITE_LEGGINGS, botas: NETHERITE_BOOTS, arma: NETHERITE_AXE}
+    xp: {niveis-min: 70, niveis-max: 110, orbes: 5000}
+    loot: {rolagens: 2, fragmentos-min: 8, fragmentos-max: 14}
+    barra: {cor: RED, simbolo: "☠", glifo: "<white>\uE003</white>"}
+    frases:
+      - "Apenas aquilo que sobreviveu ao fogo primordial do abismo suportará a ira de um ser que desafia o próprio Ragnarök."
+      - "O diamante chorará em estilhaços; vista as cinzas ancestrais da netherita ou torne-se apenas mais um eco no vazio."
+      - "Diante da ruína absoluta, somente os forjados nas entranhas do submundo têm o direito de erguer uma lâmina."

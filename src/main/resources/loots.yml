@@ -1,0 +1,161 @@
+# encantamentos: use o id do jogo (sharpness, protection, smite...). Níveis até 255.
+# passivo: trovao | sorver | geada
+fragmento: fragmento_runico
+
+passivos:
+  trovao: {chance: 0.30, somente-critico: true, dano: 6}
+  sorver: {chance: 0.25, cura: 2}
+  geada:  {chance: 0.25}
+
+itens:
+  fragmento_runico:
+    material: ECHO_SHARD
+    tiers: []
+    peso: 0
+    nome: "<gradient:#b388ff:#8c9eff>ᚱ Fragmento Rúnico</gradient>"
+    lore:
+      - "<gray>Um estilhaço que ainda sussurra."
+  lamina_de_ferro:
+    material: IRON_SWORD
+    tiers: [1]
+    peso: 20
+    nome: "<gradient:#d7d2cc:#8e9eab>Lâmina do Vigia</gradient>"
+    lore:
+      - "<gray>Guardou portões que já não existem."
+    encantamentos:
+      sharpness: 6
+      unbreaking: 3
+  couraca_de_ferro:
+    material: IRON_CHESTPLATE
+    tiers: [1]
+    peso: 20
+    nome: "<gradient:#d7d2cc:#8e9eab>Couraça do Huscarl</gradient>"
+    encantamentos:
+      protection: 6
+      unbreaking: 3
+  presa_de_fenrir:
+    material: IRON_SWORD
+    tiers: [1, 2]
+    peso: 10
+    nome: "<gradient:#a8ff78:#78ffd6>🌿 Presa de Fenrir</gradient>"
+    lore:
+      - "<gray>Morde duas vezes antes do grito."
+    encantamentos:
+      sharpness: 6
+      looting: 4
+    velocidade-ataque: 0.6
+    passivo: sorver
+  tomo_do_ferro:
+    material: ENCHANTED_BOOK
+    tiers: [1]
+    peso: 15
+    nome: "<yellow>Saga do Ferreiro</yellow>"
+    encantamentos:
+      protection: 6
+  espada_de_skuld:
+    material: DIAMOND_SWORD
+    tiers: [2]
+    peso: 20
+    nome: "<gradient:#667eea:#764ba2>Agulha de Skuld</gradient>"
+    lore:
+      - "<gray>Corta o fio do destino."
+    encantamentos:
+      sharpness: 7
+      fire_aspect: 3
+      unbreaking: 5
+  egide_de_ymir:
+    material: DIAMOND_CHESTPLATE
+    tiers: [2, 3]
+    peso: 12
+    nome: "<gradient:#00f2fe:#4facfe>❄ Égide de Ymir, Muralha Eterna</gradient>"
+    lore:
+      - "<gray>Talhada do primeiro gelo."
+    encantamentos:
+      protection: 7
+      thorns: 5
+      unbreaking: 6
+  elmo_do_corvo:
+    material: DIAMOND_HELMET
+    tiers: [2]
+    peso: 18
+    nome: "<gradient:#434343:#9e9e9e>Elmo do Corvo</gradient>"
+    encantamentos:
+      protection: 7
+      unbreaking: 5
+      respiration: 4
+  lanca_da_geada:
+    material: NETHERITE_SWORD
+    tiers: [2]
+    peso: 4
+    nome: "<gradient:#e0ffff:#5dade2>Sussurro de Niflheim</gradient>"
+    lore:
+      - "<gray>O ar congela ao redor do fio."
+    encantamentos:
+      sharpness: 7
+      unbreaking: 4
+    passivo: geada
+  tomo_de_odin:
+    material: ENCHANTED_BOOK
+    tiers: [2, 3]
+    peso: 10
+    nome: "<gradient:#f7971e:#ffd200>Tomo Proibido de Odin</gradient>"
+    lore:
+      - "<gray>Ele deu um olho por esta página."
+    encantamentos:
+      efficiency: 8
+  mjolnir:
+    material: MACE
+    tiers: [3]
+    peso: 8
+    nome: "<gradient:#ff4500:#ffd700>⚡ Mjölnir, o Martelo do Trovão</gradient>"
+    lore:
+      - "<gray>Só responde a quem golpeia do alto."
+      - "<yellow>Passivo: críticos invocam o trovão."
+    encantamentos:
+      sharpness: 9
+      knockback: 4
+      fire_aspect: 3
+      unbreaking: 7
+    passivo: trovao
+  crepusculo:
+    material: NETHERITE_SWORD
+    tiers: [3]
+    peso: 10
+    nome: "<gradient:#8b0000:#ff0055>🔥 Crepúsculo do Ragnarök</gradient>"
+    lore:
+      - "<gray><italic>Forjada nas cinzas do fim dos tempos,"
+      - "<gray><italic>esta lâmina bebe a essência dos caídos."
+    encantamentos:
+      sharpness: 8
+      looting: 6
+      smite: 8
+      mending: 2
+    passivo: sorver
+  peitoral_do_abismo:
+    material: NETHERITE_CHESTPLATE
+    tiers: [3]
+    peso: 12
+    nome: "<gradient:#232526:#c31432>Coração de Surtr</gradient>"
+    encantamentos:
+      protection: 8
+      thorns: 5
+      unbreaking: 7
+      mending: 1
+  grevas_do_abismo:
+    material: NETHERITE_LEGGINGS
+    tiers: [3]
+    peso: 10
+    nome: "<gradient:#232526:#c31432>Grevas de Surtr</gradient>"
+    encantamentos:
+      protection: 8
+      unbreaking: 7
+      swift_sneak: 4
+  livro_supremo:
+    material: ENCHANTED_BOOK
+    tiers: [3]
+    peso: 10
+    nome: "<gradient:#ff00cc:#333399>Edda Suprema</gradient>"
+    encantamentos:
+      sharpness: 8
+      protection: 8
+      looting: 6

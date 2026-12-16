@@ -1,0 +1,41 @@
+# Valhalla's Bane - configurações gerais. Aplique mudanças com /bane reload
+spawn:
+  natural: true
+  chance: 0.002                # chance por spawn natural de monstro (0.002 = 0,2%)
+  intervalo-segundos: 900      # tempo mínimo entre dois chefes
+  maximo-ativos: 3
+  mundos: [world, world_nether]   # confira o nome das pastas do seu servidor
+  somente-superficie: true
+  distancia-minima-jogador: 24
+  distancia-maxima-jogador: 128
+  distancia-entre-chefes: 300
+  anti-farm-max-monstros: 12   # monstros num raio de 16 blocos
+  sumir-apos-minutos: 30       # sem jogador a 64 blocos (0 = nunca)
+
+rastreio:
+  radar: 150
+  combate: 40
+
+resource-pack:
+  # auto = glifos só para quem carregou um resource pack | sempre | nunca
+  # "auto" não distingue qual pack foi aceito; use apenas o pack do servidor.
+  glifos: auto
+
+loot:
+  participacao-minima: 0.10    # fração do dano total para ganhar recompensa
+  remover-drops-vanilla: true
+
+# Tradução de biomas usada no presságio
+biomas:
+  plains: "Planícies"
+  forest: "Floresta"
+  dark_forest: "Floresta Negra"
+  taiga: "Taiga"
+  snowy_plains: "Planícies Nevadas"
+  desert: "Deserto"
+  swamp: "Pântano"
+  savanna: "Savana"
+  jungle: "Selva"
+  meadow: "Prado"
+  nether_wastes: "Ermos do Nether"
+  soul_sand_valley: "Vale das Almas"

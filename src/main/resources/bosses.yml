@@ -1,0 +1,42 @@
+# cabeca: "hdb:12345" | "base64:<textura>" | "itemsadder:ns:id" | "oraxen:id" | um Material
+bosses:
+  draugr:
+    titulo: "Draugr-Koning"
+    tipo: WITHER_SKELETON
+    tiers: [1, 2]
+    cabeca: SKELETON_SKULL
+    multiplicador-vida: 1.0
+    multiplicador-dano: 1.0
+  valkyria:
+    titulo: "Valkyria Caída"
+    tipo: STRAY
+    tiers: [2, 3]
+    cabeca: DRAGON_HEAD
+    arma: BOW
+    multiplicador-vida: 0.85
+    multiplicador-dano: 0.9
+  jotunn:
+    titulo: "Jotunn"
+    tipo: ZOMBIE
+    tiers: [3]
+    cabeca: PIGLIN_HEAD
+    multiplicador-vida: 1.02
+    multiplicador-dano: 1.15
+  berserkr:
+    titulo: "Berserkr Amaldiçoado"
+    tipo: VINDICATOR
+    tiers: [1, 2]
+    cabeca: ""
+    arma: IRON_AXE
+    multiplicador-vida: 0.9
+    multiplicador-dano: 1.1
+
+nomes: [Hildir, Skuld, Fenrir-Blod, Ulfgar, Ragnhild, Torsten, Vargr, Eirik, Sigrun, Grimnir, Hrafn, Ylva]
+epitetos:
+  - "o Devorador de Cinzas"
+  - "a Tecelã do Eclipse"
+  - "o Flagelo de Midgard"
+  - "o Coveiro dos Reis"
+  - "a Voz do Inverno Sem Fim"
+  - "o Juramento Quebrado"
+  - "o Último Corvo"

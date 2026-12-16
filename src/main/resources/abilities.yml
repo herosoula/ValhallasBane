@@ -1,0 +1,22 @@
+# Coloque "ativo: false" para tirar um afixo do sorteio
+afixos:
+  marca_da_ruina:      {ativo: true, cargas: 3, dano-verdadeiro: 6, silencio-segundos: 4}
+  sangramento:         {ativo: true, chance: 0.35, dano-por-segundo: 1.0}
+  ancora_gravitacional: {ativo: true, alcance: 32}
+  pesadelo_sensorial:  {ativo: true}          # age durante a preparação de combos (Tier II e III)
+  corrupcao_armadura:  {ativo: true, dano-pesado: 6, segundos: 8, desgaste: 3}
+  sede_de_sangue:      {ativo: true, cura: 1.0}
+  escudo_runico:       {ativo: true, recarga: 20, duracao: 5, reducao: 0.7}
+  passo_sombrio:       {ativo: true, recarga: 14}
+
+combos:
+  recarga: 12
+  # os danos abaixo são multiplicados pelo tier
+  investida_do_lobo:    {aviso-ticks: 16, raio: 4.5, dano: 5}
+  prisao_de_helheim:    {prisao-ticks: 30, fuga-ticks: 30, espectros: 3, maximo-lacaios: 8, dano: 6}
+  julgamento_do_trovao: {aviso-ticks: 30, dano: 5}
+  furia_de_berserker:   {vida: 0.30, escala-extra: 0.15}
+
+fases:
+  segunda: 0.65   # fração de vida em que o Tier III invoca reforços
+  lacaios: 3
